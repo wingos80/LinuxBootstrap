@@ -29,6 +29,7 @@ Installing core tools...
 sudo apt install build-essential
 sudo apt install -y git curl wget gpg wl-clipboard
 sudo apt install tmux
+sudo apt install tree
 sudo snap install docker
 
 
