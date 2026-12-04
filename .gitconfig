@@ -2,6 +2,7 @@
 [user]
 	email = wingyc80@gmail.com
 	name = wingos80
+	signingkey = 39A616F863072827
 [commit]
 	gpgsign = true
 [tag]

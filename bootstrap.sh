@@ -32,6 +32,14 @@ sudo apt install tmux
 sudo apt install tree
 sudo snap install docker
 
+# --- Proton Pass ---
+echo "
+
+Installing Camera (gnome-snapshot)...
+
+"
+
+sudo apt install gnome-snapshot
 
 # --- Proton Pass ---
 echo "

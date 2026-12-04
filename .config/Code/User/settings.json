@@ -46,11 +46,10 @@
     "cmake.configureOnOpen": false,
     "cmake.showConfigureWithDebuggerNotification": false,
     "cmake.configureOnEdit": false,
-    "gitlens.ai.model": "vscode",
-    "gitlens.ai.vscode.model": "copilot:gpt-4.1",
     "explorer.confirmDragAndDrop": false,
     "terminal.integrated.minimumContrastRatio": 1,
-    "terminal.integrated.gpuAcceleration": "off"
+    "terminal.integrated.gpuAcceleration": "off",
+    "claudeCode.hideOnboarding": true
     // "latex-workshop.latex.autoClean.run": "onBuilt",
     // "latex-workshop.latex.clean.fileTypes": [ "./*.synctex.gz"]
 }
