@@ -131,3 +131,5 @@ export GPG_TTY=$(tty)
 # set DOTENV_PATH so all projects can use one .env (bad idea?)
 export DOTENV_PATH=$HOME/.env
 
+# add go path to bin
+export PATH="$PATH:$HOME/go/bin"

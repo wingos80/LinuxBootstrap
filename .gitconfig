@@ -14,5 +14,6 @@
 [core]
 	autocrlf = true
 	editor = code --wait
+	safecrlf = false
 [credential]
 	helper = store
