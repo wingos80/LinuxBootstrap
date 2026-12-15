@@ -133,3 +133,7 @@ export DOTENV_PATH=$HOME/.env
 
 # add go path to bin
 export PATH="$PATH:$HOME/go/bin"
+
+
+# Generated for pdtm. Do not edit.
+export PATH=$PATH:/home/wing/.pdtm/go/bin
