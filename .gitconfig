@@ -12,7 +12,7 @@
 [merge]
 	ff = only
 [core]
-	autocrlf = true
+	autocrlf = false
 	editor = code --wait
 	safecrlf = false
 [credential]
